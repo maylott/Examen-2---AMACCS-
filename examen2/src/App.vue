@@ -1,10 +1,16 @@
 <template>
-  <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
-  </nav>
-  <router-view/>
+  <FormularioUser/>
 </template>
+
+<script>
+import FormularioUser from './components/FormularioUser.vue';
+
+export default {
+  components: {
+    FormularioUser
+  }
+};
+</script>
 
 <style>
 #app {
