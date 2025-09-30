@@ -6,19 +6,24 @@
 		</div>
 		<form class="card-form">
 			<div class="input">
-				<input type="text" class="input-field" value="Alexander Parkinson" required />
+				<input type="text" class="input-field" value="Paola Perez" required />
 				<label class="input-label">Name</label>
 			</div>
 			<div class="input">
-				<input type="" class="input-field" value="vlockn@gmail.com" required />
+				<input type="number" class="input-field" value="20" required />
 				<label class="input-label">Ege</label>
 			</div>
 			<div class="input">
-				<input type="password" class="input-field" required />
-				<label class="input-label">Password</label>
+				<input type="number" class="input-field" value="2022" required />
+				<label class="input-label">Army since</label>
 			</div>
+			<div class="input">
+				<input type="text" class="input-field" value="V" required />
+				<label class="input-label">Bias</label>
+			</div>
+
 			<div class="action">
-				<button class="action-button">Get started</button>
+				<button class="action-button">Create</button>
 			</div>
 		</form>
 		<div class="card-info">
