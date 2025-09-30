@@ -1,13 +1,13 @@
 <template>
-  <FormularioUser/>
+  <Formulario/>
 </template>
 
 <script>
-import FormularioUser from './components/FormularioUser.vue';
+import Formulario from './components/Formulario.vue';
 
 export default {
   components: {
-    FormularioUser
+    Formulario
   }
 };
 </script>
